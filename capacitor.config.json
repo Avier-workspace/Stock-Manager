@@ -1,0 +1,12 @@
+{
+  "appId": "com.avier.stockmanager",
+  "appName": "Avier Stock Manager",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
