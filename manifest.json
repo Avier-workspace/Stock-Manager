@@ -1,0 +1,25 @@
+{
+  "name": "Avier Stock Manager",
+  "short_name": "Avier Stock",
+  "description": "Offline-first multi-location inventory, GST billing, barcode scanning, and Party Khata by Avier Workspace.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f1ec",
+  "theme_color": "#115e59",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
